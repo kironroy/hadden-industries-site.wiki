@@ -1,6 +1,6 @@
 # Batteries Research 
 
-[](#-top)
+[Top](#-top)
 ## Navigation
 
 - [Electric Car Battery Basics](#-electric-car-battery-basics)
