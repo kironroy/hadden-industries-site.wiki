@@ -108,9 +108,29 @@ Sodium-Ion Batteries: Use table salt instead of lithium—cheaper and abundant, 
 
 Magnesium & Aluminum-Air: Still experimental, but offer high energy potential with minimal environmental footprint.
 
-🧠 Big Picture
+### 🧠 Big Picture
 The future of sustainable batteries lies in material innovation + smart lifecycle management. Organic cathodes and LFPs are already proving viable, and with better recycling and ethical sourcing, we’re inching closer to batteries that support clean energy without dirty consequences.
 
 Want to explore which of these could realistically power the next wave of EVs—or how they compare in terms of cost and performance? I’ve got charts for that.
+
+### 🔗 Links
+
+1. [Different Types of EV Batteries – GreenCars](https://www.greencars.com/greencars-101/different-types-of-ev-batteries)  
+2. [How Do EV Batteries Work? – MIT Technology Review](https://www.technologyreview.com/2023/02/17/1068037/how-do-ev-batteries-work/)  
+3. [EV Batteries 101 – RMI](https://rmi.org/ev-batteries-101-the-basics/)  
+4. [EV Battery Overview – Evenergi](https://www.evenergi.com/ev-basics-ev-batteries/)  
+5. [Do All Electric Cars Use Lithium Batteries? – Motor & Wheels](https://motorandwheels.com/all-electric-cars-use-lithium-batteries/)  
+6. [Do All EVs Use the Same Battery? – ElectricCarWiki](https://electriccarwiki.com/do-all-electric-cars-use-the-same-battery/)  
+7. [5 Battery Technologies to Replace Lithium-Ion in EVs – SodiumBatteryHub](https://sodiumbatteryhub.com/2025/07/18/5-battery-technologies-to-replace-lithium-ion-in-evs/)  
+8. [Alternatives to Lithium-Ion Batteries – Android Authority](https://www.androidauthority.com/lithium-ion-battery-alternatives-3356834/)  
+9. [9 Alternatives to Lithium Batteries – Sustainable Wave](https://sustainablewave.com/alternatives-to-lithium-batteries/)  
+10. [MIT’s Organic Cathode Breakthrough – MIT News](https://news.mit.edu/2024/cobalt-free-batteries-could-power-future-cars-0118)  
+11. [Cleaner Alternative to Cobalt in Batteries – Forbes](https://www.forbes.com/sites/britneynguyen/2023/10/19/researchers-create-cleaner-alternative-to-using-cobalt-in-batteries/)  
+12. [Cobalt-Free Organic Cathode Research – EEPower](https://eepower.com/tech-insights/research-targets-cobalt-free-alternatives-for-ev-batteries/)  
+13. [Sustainable Alternatives to Lithium & Cobalt – NenPower](https://nenpower.com/blog/are-there-any-sustainable-alternatives-to-lithium-and-cobalt-mining/)  
+14. [Argonne’s Cobalt-Free Cathode – Argonne National Laboratory](https://www.anl.gov/article/scientists-develop-more-humane-environmentally-friendly-battery-material)  
+15. [IM Motors EV Platform Overview](https://www.immotors.com/global/en/ls6_detail)  
+16. [QuantumScape Solid-State Batteries](https://www.quantumscape.com/)
+
 
 
