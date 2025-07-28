@@ -1,4 +1,4 @@
-# 🔋Batteries Research 
+# Batteries Research 
 
 ## 📑 Navigation
 
