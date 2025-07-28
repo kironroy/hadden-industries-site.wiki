@@ -11,7 +11,7 @@
 - [Links](#-links)
 
 
-🔋 **Electric Car Battery Basics**
+### 🔋 **Electric Car Battery Basics**
 
 Electric vehicles (EVs) are powered by **rechargeable battery packs**, most commonly **lithium-ion batteries**. These batteries store electrical energy and supply it to the motor, replacing the need for gasoline. Here's how they work at a fundamental level:
 
