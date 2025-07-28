@@ -142,5 +142,8 @@ Want to explore which of these could realistically power the next wave of EVs—
 15. [IM Motors EV Platform Overview](https://www.immotors.com/global/en/ls6_detail)  
 16. [QuantumScape Solid-State Batteries](https://www.quantumscape.com/)
 
+---
+
+[⬆️ Back to Top](#-batteries-research)
 
 
