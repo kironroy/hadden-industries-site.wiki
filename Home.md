@@ -1,1 +1,2 @@
-Welcome to the hadden-industries-site wiki!
+# Main
+🔗 [Hadden Industries Official Site](https://hadden.netlify.app/)
