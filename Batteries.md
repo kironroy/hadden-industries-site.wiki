@@ -1,4 +1,14 @@
-# 🔋Batteries
+# 🔋Batteries Research 
+
+## 📑 Navigation
+
+- [Electric Car Battery Basics](#electric-car-battery-basics)
+- [How They Work](#️-how-they-work)
+- [Common Battery Types](#-common-battery-types)
+- [Do All EVs Use the Same Battery?](#-do-all-evs-use-the-same-battery)
+- [Big Picture](#-big-picture)
+- [Links](#-links)
+
 
 🔋 **Electric Car Battery Basics**
 
