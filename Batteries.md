@@ -145,6 +145,6 @@ Want to explore which of these could realistically power the next wave of EVs—
 
 ---
 
-[⬆️ Back to Top](#-navigation)
+[Back to Top](#-navigation)
 
 
